@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://text-in-handschrift.github.io/Handschrift/sitemap.xml
