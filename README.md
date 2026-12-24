@@ -1,3 +1,3 @@
 # Text in Handschrift
 
-Startadresse der Website, leitet weiter zu https://text-in-handschrift.github.io/Handschrift/
+Kostenlose Website, die Text in Handschrift umwandelt: https://text-in-handschrift.github.io/

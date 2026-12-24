@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://text-in-handschrift.github.io/Handschrift/sitemap.xml
+Sitemap: https://text-in-handschrift.github.io/sitemap.xml
